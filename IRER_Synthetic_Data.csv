@@ -1,0 +1,51 @@
+IR_Number,Prov_Ali,Prov_Org,Facility_Alias,Facility,Service_Date,Incident,Charge,Status,IRStatus,Entry_Date,Notes,Provider_Name,Result,Notes_Category
+63561,MSANM,Main Street,ENMMC,Eastern New Mexico Medical Center,10/7/2025,231003,187,99,NULL,10/14/2025,IR/Block Documentation Missing/Incomplete/Block note Missing,ANDERSON CASSANDRA,NULL
+63680,MSANM,Main Street,ENMMC,Eastern New Mexico Medical Center,10/7/2025,231003,2850,99,NULL,10/14/2025,ER/Block Documentation Missing/Incomplete/Block note Missing,ANDERSON CASSANDRA,NULL
+66282,MSANM,Main Street,MMCLC,Memorial Medical Center,9/30/2025,227800,1710,99,NULL,10/3/2025,IR/HIM/NB/Missing Provider Signature/add crna,ANDERSON CASSANDRA,Non Billable IR,Missing demo
+84792,MSANM,Main Street,PREHOS,Presbyterian Hospital,8/15/2025,212158,0,99,NULL,8/21/2025,IR/HIM/NB/Missing Provider Signature/add crna,ANDERSON CASSANDRA,Non Billable IR
+85093,MSANM,Main Street,PREHOS,Presbyterian Hospital,8/15/2025,212162,0,99,NULL,8/6/2025,ER/HIM/Billable/Block Documentation Missing/Incomplete/Post op pain block LFCN and femoral block note missing,PARRISH CHRISTINA,NULL
+92262,MSANM,Main Street,PRMRIO,Presbyterian Rio,7/30/2025,206196,2090,99,NULL,8/7/2025,Block note missing/Incomplete documentation,PARRISH CHRISTINA,NULL
+71345,MSANM,Main Street,ENMMC,Eastern New Mexico Medical Center,9/15/2025,218450,1250,99,NULL,9/22/2025,EIR/HIM/NB/Need Op Note/Relevant diagnosis for procedure,JOHNSON MICHAEL,NULL
+73891,MSANM,Main Street,MMCLC,Memorial Medical Center,9/20/2025,220310,3200,99,NULL,9/28/2025,Block Documentation Missing/Incomplete,SMITH ROBERT,NULL
+79234,MSANM,Main Street,PREHOS,Presbyterian Hospital,8/28/2025,209876,450,99,NULL,9/5/2025,IR/HIM/Billable/Missing Provider Signature,ANDERSON CASSANDRA,Billable IR
+81567,MSANM,Main Street,PRMRIO,Presbyterian Rio,8/10/2025,210543,1875,99,NULL,8/18/2025,Block note missing/Post op pain block LFCN missing,PARRISH CHRISTINA,NULL
+88234,MSANM,Main Street,ENMMC,Eastern New Mexico Medical Center,8/5/2025,208765,2300,99,NULL,8/12/2025,Block Documentation Missing/Incomplete/Block note Missing,JOHNSON MICHAEL,NULL
+91456,MSANM,Main Street,MMCLC,Memorial Medical Center,7/25/2025,205432,980,99,NULL,8/2/2025,EIR/HIM/NB/Need Op Note,SMITH ROBERT,Non Billable IR
+94678,MSANM,Main Street,PREHOS,Presbyterian Hospital,7/18/2025,202198,1640,99,NULL,7/25/2025,IR/HIM/NB/Missing Provider Signature/add crna,ANDERSON CASSANDRA,Non Billable IR
+97890,MSANM,Main Street,PRMRIO,Presbyterian Rio,7/10/2025,199876,2750,99,NULL,7/17/2025,Block Documentation Missing/Incomplete,PARRISH CHRISTINA,NULL
+100123,MSANM,Main Street,ENMMC,Eastern New Mexico Medical Center,6/30/2025,196543,320,99,NULL,7/8/2025,ER/HIM/Billable/Block Documentation Missing,JOHNSON MICHAEL,NULL
+102345,MSANM,Main Street,MMCLC,Memorial Medical Center,6/22/2025,193210,4100,99,NULL,6/30/2025,Block note missing/Incomplete documentation/Post op pain block missing,SMITH ROBERT,NULL
+104567,MSANM,Main Street,PREHOS,Presbyterian Hospital,6/15/2025,189877,0,99,NULL,6/23/2025,IR/HIM/NB/Missing Provider Signature,ANDERSON CASSANDRA,Non Billable IR
+106789,MSANM,Main Street,PRMRIO,Presbyterian Rio,6/8/2025,186544,1560,99,NULL,6/16/2025,EIR/HIM/NB/Need Op Note/Relevant diagnosis for procedure,PARRISH CHRISTINA,NULL
+109012,MSANM,Main Street,ENMMC,Eastern New Mexico Medical Center,5/30/2025,183211,890,99,NULL,6/7/2025,Block Documentation Missing/Incomplete/Block note Missing,JOHNSON MICHAEL,NULL
+111234,MSANM,Main Street,MMCLC,Memorial Medical Center,5/22/2025,179878,2100,1,NULL,5/30/2025,IR/HIM/NB/Missing Provider Signature/add crna - Crook James Lowry MD,SMITH ROBERT,Bill As is
+113456,MSANM,Main Street,PREHOS,Presbyterian Hospital,5/15/2025,176545,1430,99,NULL,5/23/2025,Block note missing/Post op pain block LFCN and femoral block note missing,ANDERSON CASSANDRA,Voided
+115678,MSANM,Main Street,PRMRIO,Presbyterian Rio,5/8/2025,173212,3350,99,NULL,5/16/2025,Block Documentation Missing/Incomplete,PARRISH CHRISTINA,NULL
+117890,MSANM,Main Street,ENMMC,Eastern New Mexico Medical Center,4/30/2025,169879,760,99,NULL,5/8/2025,EIR/HIM/NB/Need Op Note,JOHNSON MICHAEL,Non Billable IR
+120123,MSANM,Main Street,MMCLC,Memorial Medical Center,4/22/2025,166546,2870,99,NULL,4/30/2025,Block Documentation Missing/Incomplete/Block note Missing,SMITH ROBERT,NULL
+122345,MSANM,Main Street,PREHOS,Presbyterian Hospital,4/15/2025,163213,0,1,NULL,4/23/2025,IR/HIM/NB/Missing Provider Signature,ANDERSON CASSANDRA,Non Billable IR
+124567,MSANM,Main Street,PRMRIO,Presbyterian Rio,4/8/2025,159880,1990,99,NULL,4/16/2025,ER/HIM/Billable/Block Documentation Missing,PARRISH CHRISTINA,NULL
+126789,MSANM,Main Street,ENMMC,Eastern New Mexico Medical Center,3/30/2025,156547,1120,99,NULL,4/7/2025,Block note missing/Incomplete documentation,JOHNSON MICHAEL,NULL
+129012,MSANM,Main Street,MMCLC,Memorial Medical Center,3/22/2025,153214,3600,99,NULL,3/30/2025,EIR/HIM/NB/Need Op Note/Relevant diagnosis for procedure,SMITH ROBERT,NULL
+131234,MSANM,Main Street,PREHOS,Presbyterian Hospital,3/15/2025,149881,680,99,NULL,3/23/2025,Block Documentation Missing/Incomplete/Block note Missing,ANDERSON CASSANDRA,NULL
+133456,MSANM,Main Street,PRMRIO,Presbyterian Rio,3/8/2025,146548,2240,99,NULL,3/16/2025,IR/HIM/NB/Missing Provider Signature/add crna,PARRISH CHRISTINA,Non Billable IR
+135678,MSANM,Main Street,ENMMC,Eastern New Mexico Medical Center,2/28/2025,143215,1780,0,NULL,3/8/2025,Block Documentation Missing/Incomplete,JOHNSON MICHAEL,NULL
+137890,MSANM,Main Street,MMCLC,Memorial Medical Center,2/20/2025,139882,940,99,NULL,2/28/2025,ER/HIM/Billable/Block Documentation Missing/Post op pain block missing,SMITH ROBERT,NULL
+140123,MSANM,Main Street,PREHOS,Presbyterian Hospital,2/12/2025,136549,2560,99,NULL,2/20/2025,EIR/HIM/NB/Need Op Note,ANDERSON CASSANDRA,Non Billable IR
+142345,MSANM,Main Street,PRMRIO,Presbyterian Rio,2/5/2025,133216,1350,99,NULL,2/13/2025,Block note missing/LFCN and femoral block note missing,PARRISH CHRISTINA,NULL
+144567,MSANM,Main Street,ENMMC,Eastern New Mexico Medical Center,1/28/2025,129883,3010,99,NULL,2/5/2025,Block Documentation Missing/Incomplete/Block note Missing,JOHNSON MICHAEL,NULL
+146789,MSANM,Main Street,MMCLC,Memorial Medical Center,1/20/2025,126550,870,99,NULL,1/28/2025,IR/HIM/NB/Missing Provider Signature,SMITH ROBERT,Non Billable IR
+149012,MSANM,Main Street,PREHOS,Presbyterian Hospital,1/12/2025,123217,2180,99,NULL,1/20/2025,Block Documentation Missing/Incomplete,ANDERSON CASSANDRA,NULL
+151234,MSANM,Main Street,PRMRIO,Presbyterian Rio,1/5/2025,119884,1670,99,NULL,1/13/2025,EIR/HIM/NB/Need Op Note/Relevant diagnosis for procedure,PARRISH CHRISTINA,NULL
+153456,MSANM,Main Street,ENMMC,Eastern New Mexico Medical Center,12/28/2024,116551,4250,99,NULL,1/5/2025,Block note missing/Post op pain block LFCN missing,JOHNSON MICHAEL,NULL
+155678,MSANM,Main Street,MMCLC,Memorial Medical Center,12/20/2024,113218,590,99,NULL,12/28/2024,IR/HIM/NB/Missing Provider Signature/add crna,SMITH ROBERT,Non Billable IR
+157890,MSANM,Main Street,PREHOS,Presbyterian Hospital,12/12/2024,109885,2920,99,NULL,12/20/2024,Block Documentation Missing/Incomplete/Block note Missing,ANDERSON CASSANDRA,NULL
+160123,MSANM,Main Street,PRMRIO,Presbyterian Rio,12/5/2024,106552,1460,99,NULL,12/13/2024,EIR/HIM/NB/Need Op Note,PARRISH CHRISTINA,Non Billable IR
+162345,MSANM,Main Street,ENMMC,Eastern New Mexico Medical Center,11/28/2024,103219,3380,99,NULL,12/6/2024,Block Documentation Missing/Incomplete,JOHNSON MICHAEL,NULL
+164567,MSANM,Main Street,MMCLC,Memorial Medical Center,11/20/2024,99886,1090,99,NULL,11/28/2024,ER/HIM/Billable/Block Documentation Missing/Post op pain block missing,SMITH ROBERT,NULL
+166789,MSANM,Main Street,PREHOS,Presbyterian Hospital,11/12/2024,96553,2640,99,NULL,11/20/2024,IR/HIM/NB/Missing Provider Signature,ANDERSON CASSANDRA,Non Billable IR
+169012,MSANM,Main Street,PRMRIO,Presbyterian Rio,11/5/2024,93220,1820,99,NULL,11/13/2024,Block note missing/Incomplete documentation,PARRISH CHRISTINA,NULL
+171234,MSANM,Main Street,ENMMC,Eastern New Mexico Medical Center,10/28/2024,89887,730,99,NULL,11/5/2024,Block Documentation Missing/Incomplete/Block note Missing,JOHNSON MICHAEL,NULL
+173456,MSANM,Main Street,MMCLC,Memorial Medical Center,10/20/2024,86554,3120,99,NULL,10/28/2024,EIR/HIM/NB/Need Op Note/Relevant diagnosis for procedure,SMITH ROBERT,NULL
+175678,MSANM,Main Street,PREHOS,Presbyterian Hospital,10/12/2024,83221,980,99,NULL,10/20/2024,Block Documentation Missing/Incomplete,ANDERSON CASSANDRA,NULL
+177890,MSANM,Main Street,PRMRIO,Presbyterian Rio,10/5/2024,79888,2470,99,NULL,10/13/2024,IR/HIM/NB/Missing Provider Signature/add crna,PARRISH CHRISTINA,Non Billable IR
